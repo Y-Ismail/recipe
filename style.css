@@ -1,0 +1,57 @@
+body{
+    background-color: hsl(30, 54%, 90%);
+    display: flex;
+    justify-content: center;
+}
+.whole{
+    width: 60%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+img{
+    width: 100%;
+    border-radius: inherit;
+}
+table{
+    border-collapse: collapse;
+    width: 100%;
+    height: 200px;
+    
+}
+td{
+    border-bottom: 1px solid black;
+    padding-left: 35px;
+}
+.prept{
+    background-color: hsl(330, 100%, 98%);
+    padding: 20px;
+}
+.brown{
+    color: hsl(14, 45%, 36%);
+}
+li{
+    margin-bottom: 10px;
+    padding-left: 20px;
+}
+hr{
+    color: red;
+    margin: 30px 0px ;
+}
+
+@media screen and (max-width: 450px) {
+    body{
+        margin: 0;
+    }
+    .whole{
+        width:100%;
+        padding: 0;
+    }
+    img{
+        border-radius: 0;
+        padding: 0;
+    }
+    .mobcont{
+        padding:25px;
+    }
+}
